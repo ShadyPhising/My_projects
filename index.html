@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <title>Lovely | Watch</title>
+  </head>
+  <body>
+    <nav>
+      <div class="nav__header">   
+        <div class="nav__logo">
+          <a href="#">
+            <img src="image/logo-dark.png" alt="logo" class="logo-dark" />
+            <img src="image/logo-white.png" alt="logo" class="logo-white" />
+          </a>
+        </div>
+        <div class="nav__menu__btn" id="menu-btn">
+          <i class="ri-menu-line"></i>
+        </div>
+      </div>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="product.html">Product</a></li>
+        <li><a href="Research.html">Research</a></li>
+        <li><a href="Blog.html">Blog</a></li>
+        <li><a href="Aboutus.html">About Us</a></li>
+        <li><button class="btn" onclick="showAlert()">Buy Now</button></li>
+      </ul>
+    </nav>
+    
+    <!-- script for alert -->
+    <script>
+      function showAlert() {
+        alert("Choose the product, cost 1 million.");
+      }
+    </script>
+
+    <header class="section__container header__container" id="home">
+      <div class="header__image">
+        <img src="image/Watch1.png" alt="header" />
+        <img src="image/header-bg.png" alt="header_bg" class="header-bg" />
+        <div class="header__image__content">
+          <h4>Price: $100</h4>
+          <!-- Updated to use class instead of id -->
+          <button class="btn addToCartBtn">Add to cart</button>
+        </div>
+      </div>
+      <div class="header__content">
+        <h1>Lovely<br />Watch</h1>
+        <p>
+          Dive into our curated selection of premium Watches,
+          crafted for the ultimate fun.
+        </p>
+      </div>
+    </header>
+
+    <!-- Popup container -->
+    <div id="popupMessage" class="popup hidden">
+      Successfully added to cart!
+    </div>
+
+    <!-- Inline CSS for Popup -->
+    <style>
+      .popup {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background-color: #f5f905;
+        padding: 20px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        border-radius: 8px;
+        font-size: 18px;
+        z-index: 1000;
+        text-align: center;
+      }
+
+      .hidden {
+        display: none;
+      }
+    </style>
+
+    <!-- Product Section Start -->
+    <a href="product.html">
+      <section class="product" id="product">
+        <div class="section__container product__container">
+          <div class="product__grid">
+            <div class="product__image">
+              <img src="image/Watch2.png" alt="product" />
+            </div>
+            <div class="product__content">
+              <div class="product__card">
+                <h4>Audemars Piguet Baselworld</h4>
+                <p>Lighter Weight</p>
+                <a href="#">Learn More</a>
+              </div>
+              <div class="product__card">
+                <h4>Quality product</h4>
+                <a href="#">Learn More</a>
+              </div>
+              <div class="product__card">
+                <div class="product__colors">
+                  <div><i class="ri-check-line"></i></div>
+                  <div></div>
+                  <div></div>
+                  <div></div>
+                  <div></div>
+                </div>
+                <h4>
+                  Price: 
+                  <span class="original-price"><s style="color: red;">$150</s></span>
+                  <span class="discounted-price">$100</span>
+                </h4>
+                <p>Available colors</p>
+              </div>
+            </div>
+          </div>
+          <div class="product__btn">
+            <!-- Updated to use class instead of id -->
+            <button class="btn addToCartBtn">Add to cart</button>
+          </div>
+        </div>
+      </section>
+    </a>
+
+
+    
+
+  <!-- another section for smart watch-->
+    <section class="section__container store__container" id="store">
+      <h2>Smart Watch Design</h2>
+      <p>
+        Explore our Digital Design collection, where style meets superior
+        design and function.
+      </p>
+      <div class="store__grid">
+        <a href="product.html" class="store__link">
+          <div class="store__card">
+            <h4>Apple Watch Series 3</h4>
+            <img src="image/Smart1.png" alt="store" />
+            <h3>Price- $120</h3>
+          </div>
+        </a>
+        <a href="product.html" class="store__link">
+          <div class="store__card">
+            <h4>Apple Watch Series 3</h4>
+            <img src="image/Smart2.png" alt="store" />
+            <h3>Price- $130</h3>
+          </div>
+        </a>
+        <a href="product.html" class="store__link">
+          <div class="store__card">
+            <h4>Apple Watch Series 3 Nike+</h4>
+            <img src="image/Smart3.png" alt="store" />
+            <h3>Price- $110</h3>
+          </div>
+        </a>
+        <a href="product.html" class="store__link">
+          <div class="store__card">
+            <h4>vacprodcardhd</h4>
+            <img src="image/1652823.png.transform.vacprodcardhd.avif" alt="store" />
+            <h3>Price- $140</h3>
+          </div>
+        </a>
+        <a href="product.html" class="store__link">
+          <div class="store__card">
+            <h4>Apple Watch Ultra 2</h4>
+            <img src="image/Apple_Watch_Ultra_2_49mm_Black_Titanium_Alpine_Loop_Dark_Green_PDP_Image_Position_1__GBEN_ab9c1dc4-ff6d-43fe-984e-bc3f465e4813.webp" alt="store" />
+            <h3>Price- $100</h3>
+          </div>
+        </a>
+        <a href="product.html" class="store__link">
+          <div class="store__card">
+            <h4>sku Watch</h4>
+            <img src="image/ab0fed19-7672_sku_020-07212_0.jpg " alt="store" />
+            <h3>Price- $150</h3>
+          </div>
+        </a>
+      </div>
+    </section>
+    
+
+
+    <!-- footer page for my website-->
+    <footer class="footer">
+      <div class="footer__top">
+        <div class="footer__logo-container">
+          <img src="image/logo-white.png" alt="logo" class="footer__logo" />
+        </div>
+        <a href="Blog.html" class="footer__info">
+        <div class="footer__info">
+          <div class="footer__about">
+            <h4 >Discover Timeless Elegance</h4>
+            <p>Our collection features meticulously crafted timepieces designed to stand the test of time. Each watch is a masterpiece that tells a story of precision and innovation.</p>
+          </div>
+          </a>
+          <div class="footer__subscribe">
+            <h4>Stay Updated on New Releases</h4>
+            <form onsubmit="showThankYouMessage(event)" method="post">
+              <input type="email" placeholder="Enter your email" required />
+              <button type="submit" class="btn">Subscribe</button>
+            </form>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer__about-section">
+        <a href="aboutus.html"> 
+        <h4>About Us</h4>
+        <p>We are Lovley, a luxury watch brand that brings innovation, style, and precision together. With our curated collection of timeless timepieces, we make sure you experience the best of craftsmanship and modern design.</p>
+      </div>
+      <div class="footer__bottom">
+        <div class="footer__social">
+          <a href="#" class="footer__social-icon"><i class="fab fa-facebook"></i></a>
+          <a href="#" class="footer__social-icon"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="footer__social-icon"><i class="fab fa-instagram"></i></a>
+        </div>
+        <p>Copyright © 2024 Lovley. All rights reserved.</p>
+      </div>
+    </footer>
+    
+    
+    
+
+    <script src="script/main.js"></script>
+  </body>
+</html>

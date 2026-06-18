@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <title>Lovely | Watch</title>
+  </head>
+  <body>
+    <nav>
+      <div class="nav__header">   
+        <div class="nav__logo">
+          <a href="#">
+            <img src="image/logo-dark.png" alt="logo" class="logo-dark" />
+            <img src="image/logo-white.png" alt="logo" class="logo-white" />
+          </a>
+        </div>
+        <div class="nav__menu__btn" id="menu-btn">
+          <i class="ri-menu-line"></i>
+        </div>
+      </div>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="product.html">Product</a></li>
+        <li><a href="Research.html">Research</a></li>
+        <li><a href="Blog.html">Blog</a></li>
+        <li><a href="Aboutus.html">About Us</a></li>
+        <li><button class="btn" onclick="showAlert()">Buy Now</button></li>
+      </ul>
+    </nav>
+    
+    <!-- script for alert -->
+    <script>
+      function showAlert() {
+        alert("Choose the product, cost 1 million.");
+      }
+    </script>
+    <header>
+        <h1 style="text-align: center;">Our Team Members</h1>
+    </header>
+    <!--Team menber Section-->
+    <section class="team-members">
+        <!-- Frist member-->
+        <article>
+            <img src="image/jiwosh.jpg" alt="Jiwosh photo" style="width: 250px;height: 300px;">
+            <div style="text-align: center;">
+             <a href="jiwosh.html" target="_blank"> Jiwosh Shrestha</a>
+            </div>
+        </article>
+        <article>
+            <img src="image/shardul.jpg" alt="shardul photo" style="width: 240px;height: 300px;">
+            <div style="text-align: center;">
+                <a href="shardul.html" target="_blank"> Shardul Sagar Aryal</a>
+            </div>
+        </article>
+        <article>
+            <img src="image/rojil.jpg" alt="Rojil photo" style="width: 220px;height: 300px;">
+            <div style="text-align: center;">
+                <a href="rojil.html" target="_blank"> Rojil Maharjan</a>
+            </div>
+        </article>
+        <article>
+            <img src="image/sristi.jpg" alt="Sristi Photo" style="width:250px;height:300px ;">
+            <div style="text-align: center;">
+                <a href="sristi.html" target="_blank"> Sristi Shahi</a>
+            </div>
+        </article>
+        <article>
+            <img src="image/saiman.jpg" alt="Saiman Photo" style="width: 250px; height: 300px;">
+            <div style="text-align: center;">
+                <a href="saiman.html" target="_blank"> Saiman G.C</a><br><br><br><br><br>
+            </div>
+        </article>
+    </section>
+    <div>
+        <div id="feedbackMessage" class="popup" style="display: none;">
+            Your feedback has been submitted. Thank you for your feedback!
+        </div>
+        <!--main content container-->
+        <div class="container">
+            <!--feedback form section-->
+            <div class="feedback-form" width="63%">
+                <h2> Feedback Form</h2>
+                <!--Feedback Form -->
+                <form action="/submit-feedback" method="post" onsubmit="return validationform()">
+                    <!--Input fields for the form-->
+                    <input type="text" id="fname" name="firstname" placeholder="First name" required>
+                    <input type="text" id="lname" name="lastname" placeholder="Last name" required>
+                    <input type="text" id="address" name="address" placeholder="Address" required>
+                    <input type="email" id="email" name="email" placeholder="Email address" required>
+
+                    <!--Error message for invalid email -->
+                    <div id="emailError" style="color: red; display: none;">
+                        Please enter a valid email address.
+                    </div>
+                    <textarea id="opinion" name="opinion" placeholder="Enter your opinions here...." required></textarea>
+                    <!--Submit button-->
+                    <input type="submit" value="Submit">
+                </form>      
+            </div>
+        </div>
+    </div>
+        <!-- footer page for my website-->
+        <footer class="footer">
+          <div class="footer__top">
+            <div class="footer__logo-container">
+              <img src="image/logo-white.png" alt="logo" class="footer__logo" />
+            </div>
+            <a href="Blog.html" class="footer__info">
+            <div class="footer__info">
+              <div class="footer__about">
+                <h4 >Discover Timeless Elegance</h4>
+                <p>Our collection features meticulously crafted timepieces designed to stand the test of time. Each watch is a masterpiece that tells a story of precision and innovation.</p>
+              </div>
+              </a>
+              <div class="footer__subscribe">
+                <h4>Stay Updated on New Releases</h4>
+                <form onsubmit="showThankYouMessage(event)" method="post">
+                  <input type="email" placeholder="Enter your email" required />
+                  <button type="submit" class="btn">Subscribe</button>
+                </form>
+              </div>
+            </div>
+          </div>
+          
+          <div class="footer__about-section">
+            <a href="aboutus.html"> 
+            <h4>About Us</h4>
+            <p>We are Lovley, a luxury watch brand that brings innovation, style, and precision together. With our curated collection of timeless timepieces, we make sure you experience the best of craftsmanship and modern design.</p>
+          </div>
+          <div class="footer__bottom">
+            <div class="footer__social">
+              <a href="#" class="footer__social-icon"><i class="fab fa-facebook"></i></a>
+              <a href="#" class="footer__social-icon"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="footer__social-icon"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p>Copyright © 2024 Lovley. All rights reserved.</p>
+          </div>
+        </footer>
+        <script src="main.js"></script>
+</body>
+</html>

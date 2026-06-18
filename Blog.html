@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Section</title>
+    <link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+
+  <nav>
+    <div class="nav__header">   
+      <div class="nav__logo">
+        <a href="#">
+          <img src="image/logo-dark.png" alt="logo" class="logo-dark" />
+          <img src="image/logo-white.png" alt="logo" class="logo-white" />
+        </a>
+      </div>
+      <div class="nav__menu__btn" id="menu-btn">
+        <i class="ri-menu-line"></i>
+      </div>
+    </div>
+    <ul class="nav__links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="product.html">Product</a></li>
+      <li><a href="Research.html">Research</a></li>
+      <li><a href="Blog.html">Blog</a></li>
+      <li><a href="Aboutus.html">About Us</a></li>
+      <li><button class="btn">Buy Now</button></li>
+    </ul>
+  </nav>
+
+      <!-- script for alert -->
+      <script>
+        function showAlert() {
+          alert("Choose the product, cost 1 million.");
+        }
+      </script>
+
+  <section id="blog">
+    <div class="blog-heading">
+        <span>Latest</span>
+        <h3>Blog</h3> 
+    </div>
+    <div class="blog-container">
+        <!-- Box 1 -->
+        <div class="blog-box">
+            <div class="blog-img">
+                <img src="image/dalle.webp" alt="Blog">
+            </div>
+            <div class="blog-text">
+                <span>5 Jan 2025</span><br>
+                <a href="#" class="blog-title"><h2>Positive Impact of Technology on Watch Industry Consumer Trends</h2></a>
+                <p>
+                  Technology has a positive impact on the watch industry, modifying production and design. Advanced manufacturing methods have improved the quality of watches.
+                    <span class="dots">...</span>
+                    <span class="more">Technology have developed smarter and multifunctional watches. smartwatches provide health monitoring, fitness tracking, and smartphone connectivity. Nowadays, watches are used as accessories because they are stylish and aesthetic.</span>
+                </p>
+                <button class="read-more-btn">Read more</button>
+            </div>
+        </div>
+        <!-- Box 2-->
+        <div class="blog-box">
+          <div class="blog-img">
+              <img src="tikk.jpg" alt="Blog">
+          </div>
+          <div class="blog-text">
+              <span>5 Jan 2025</span><br>
+              <a href="#" class="blog-title"><h2>Negative Impact of Technology on Watch Industry Consumer Trends</h2></a>
+              <p>
+                the growing demand of smartwatches has reduced the interest of customers in traditional watches as customers now give more importance to functionality over traditional artistry.
+                  <span class="dots">...</span>
+                  <span class="more">On the negative side, there is a high demand for smartwatches which affects the demand for mechanical watches. Young people prefer smartwatches over mechanical watches. Mechanical and traditional watchmakers face challenges creating new types of watches. Modern watches increase stress and dependency, and they are high in cost.</span>
+              </p>
+              <button class="read-more-btn">Read more</button>
+          </div>
+      </div>
+        <!-- Box 3 -->
+        <div class="blog-box">
+            <div class="blog-img">
+                <img src="image/blog-1.jpg" alt="Blog">
+            </div>
+            <div class="blog-text">
+                <span>7 March 2020</span><br>
+                <a href="#" class="blog-title"><h2>Technology Advancement in Watch Industry</h2></a>
+                <p>
+                  A watch is a lightweight, convenient accessory, mainly worn to check time and date, providing convenience.  Over the years, the functionality of watches has evolved. Watches has changed from analog to digital with various functions. Technological advancement within the watches has turned simple watches into multifunctional adding various features. 
+                    <span class="dots">...</span>
+                    <span class="more">Smartwatches provide health and fitness tracking services and smartphone connectivity.It also provide monitoring features like heartbeat, sleep, calories burned. Smart watches combine both analog designs and digital features.</span>
+                </p>
+                <button class="read-more-btn">Read more</button>
+            </div>
+        </div>
+
+        <!-- Box 4 -->
+        <div class="blog-box">
+            <div class="blog-img">
+                <img src="image/blog-3.jpg" alt="Blog">
+            </div>
+            <div class="blog-text">
+                <span>12 Nov 2023</span><br>
+                <a href="#" class="blog-title"><h2>How Technology Can Boost Watch Sales</h2></a>
+                <p>
+                  Technology advancement plays a vital role in boosting watch sales by improving the customers experience and sales process. Technology attracts more customers through innovation like online shopping platforms, personalized recommendations. Technology makes the buying process easy and less time consuming for customers.
+                    <span class="dots">...</span>
+                    <span class="more">E-commerce platforms provide worldwide access, allowing buyers to easily browse and buy watches online. Mobile apps offer personalized experiences, encouraging customer engagement and repeat purchases.</span>
+                </p>
+                <button class="read-more-btn">Read more</button>
+            </div>
+        </div>
+    </div>
+    <!--Script for Read more-->
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      console.log('Blog section with images loaded.');
+  
+      const readMoreButtons = document.querySelectorAll('.read-more-btn');
+  
+      readMoreButtons.forEach(button => {
+          button.addEventListener('click', () => {
+              const dots = button.previousElementSibling.querySelector('.dots');
+              const moreText = button.previousElementSibling.querySelector('.more');
+  
+              if (dots.style.display === 'none') {
+                  dots.style.display = 'inline';
+                  moreText.style.display = 'none';
+                  button.textContent = 'Read more';
+              } else {
+                  dots.style.display = 'none';
+                  moreText.style.display = 'inline';
+                  button.textContent = 'Read less';
+              }
+          });
+      });
+  });
+</script>
+  
+</section>
+<section>
+  <h4>Conclusion</h4>
+  <p> The watch industry's technical advancements present an intriguing contradiction of heritage vs technology. From the fine mechanics of conventional clocks to the seamless integration of smart technologies, the industry has demonstrated remarkable adaptability and innovation. Purists will always want to celebrate handmade art and craftsmanship, but there is no denying that the introduction of smartwatch technology and connectivity has greatly expanded the audience for timekeeping devices, generating interest among younger generations, as well as a plethora of functionalities beyond telling time. The future of the watch business will thus be in the crossfire.</p>
+</section>
+
+    <!-- footer page for my website-->
+    <footer class="footer">
+      <div class="footer__top">
+        <div class="footer__logo-container">
+          <img src="image/logo-white.png" alt="logo" class="footer__logo" />
+        </div>
+        <a href="Blog.html" class="footer__info">
+        <div class="footer__info">
+          <div class="footer__about">
+            <h4 >Discover Timeless Elegance</h4>
+            <p>Our collection features meticulously crafted timepieces designed to stand the test of time. Each watch is a masterpiece that tells a story of precision and innovation.</p>
+          </div>
+          <div class="footer__subscribe">
+            <h4>Stay Updated on New Releases</h4>
+            <form onsubmit="showThankYouMessage(event)" method="post">
+              <input type="email" placeholder="Enter your email" required />
+              <button type="submit" class="btn">Subscribe</button>
+            </form>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer__about-section">
+        <a href="aboutus.html"> 
+        <h4>About Us</h4>
+        <p>We are Lovley, a luxury watch brand that brings innovation, style, and precision together. With our curated collection of timeless timepieces, we make sure you experience the best of craftsmanship and modern design.</p>
+      </div>
+      <div class="footer__bottom">
+        <div class="footer__social">
+          <a href="#" class="footer__social-icon"><i class="fab fa-facebook"></i></a>
+          <a href="#" class="footer__social-icon"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="footer__social-icon"><i class="fab fa-instagram"></i></a>
+        </div>
+        <p>Copyright © 2024 Lovley. All rights reserved.</p>
+      </div>
+    </footer>
+<script src="main.js"></script>
+</body>
+</html>

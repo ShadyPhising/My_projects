@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Research Watch Store</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    
+    <nav>
+        <div class="nav__header">
+            <div class="nav__logo">
+                <a href="#">
+                    <img src="image/logo-dark.png" alt="logo" class="logo-dark" />
+                    <img src="image/logo-white.png" alt="logo" class="logo-white" />
+                </a>
+            </div>
+            <div class="nav__menu__btn" id="menu-btn">
+                <i class="ri-menu-line"></i>
+            </div>
+        </div>
+        <ul class="nav__links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="product.html">Product</a></li>
+            <li><a href="Research.html">Research</a></li>
+            <li><a href="Blog.html">Blog</a></li>
+            <li><a href="Aboutus.html">About Us</a></li>
+            <li><button class="btn" onclick="showAlert()">Buy Now</button></li>
+        </ul>
+    </nav>
+        <style>
+.research-gallery {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 20px; 
+    text-align: center; 
+    justify-content: space-between; 
+            }
+.item {
+    width: calc(50% - 10px); 
+    box-sizing: border-box;
+    
+}
+
+.item img {
+    width: 100%; 
+    height: auto; 
+}
+
+.item p {
+    margin-top: 10px;
+   text-align: center;
+}
+
+ 
+        </style>
+    
+        <section>
+            <h2>Research</h2>
+            <div class="research-gallery">
+                <div class="item">
+                        <img src="../JR'SSS/image/homess.jpg" alt="Reference image">
+                </div>
+                <div class="item">
+                    <a href="https://timekeeper-demo.myshopify.com/">
+                        <img src="../JR'SSS/image/homeref.jpg" alt="Reference">
+                    </a>
+                    <p>Reference for home page was taken from <a href="https://timekeeper-demo.myshopify.com/">myshopify</a></p>
+                </div>
+                <div class="item">
+                   <img src="../JR'SSS/image/productss.jpg" alt="Reference">
+                </div>
+                <div class="item">
+                    <a href="https://www.vacheron-constantin.com/">
+                        <img src="../JR'SSS/image/proref.jpg" alt="Reference">
+                    </a>
+                    <p>Reference for product page was taken from <a href="https://www.behance.net/gallery/206804753/Clocky">Behance</a></p>
+                </div>
+                <div class="item">
+                        <img src="../JR'SSS/image/blogss.jpg" alt="Reference">
+                
+                </div>
+                <div class="item">
+                    <img src="../JR'SSS/image/blogref.jpg" alt="Website image">
+                    <p>Reference for the blog page was taken from <a href="https://teddybaldassarre.com/en-int/blogs/watches">teddybaldassarre</a></p>
+                </div>
+            </div>
+        </section>
+    
+    </body>
+    
+    <footer class="footer">
+        <div class="footer__top">
+          <div class="footer__logo-container">
+            <img src="image/logo-white.png" alt="logo" class="footer__logo" />
+          </div>
+          <a href="Blog.html" class="footer__info">
+          <div class="footer__info">
+            <div class="footer__about">
+              <h4 >Discover Timeless Elegance</h4>
+              <p>Our collection features meticulously crafted timepieces designed to stand the test of time. Each watch is a masterpiece that tells a story of precision and innovation.</p>
+            </div>
+            <div class="footer__subscribe">
+              <h4>Stay Updated on New Releases</h4>
+              <form onsubmit="showThankYouMessage(event)" method="post">
+                <input type="email" placeholder="Enter your email" required />
+                <button type="submit" class="btn">Subscribe</button>
+              </form>
+            </div>
+          </div>
+        </div>
+        
+        <div class="footer__about-section">
+          <a href="aboutus.html"> 
+          <h4>About Us</h4>
+          <p>We are Lovley, a luxury watch brand that brings innovation, style, and precision together. With our curated collection of timeless timepieces, we make sure you experience the best of craftsmanship and modern design.</p>
+        </div>
+        <div class="footer__bottom">
+          <div class="footer__social">
+            <a href="#" class="footer__social-icon"><i class="fab fa-facebook"></i></a>
+            <a href="#" class="footer__social-icon"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="footer__social-icon"><i class="fab fa-instagram"></i></a>
+          </div>
+          <p>Copyright © 2024 Lovley. All rights reserved.</p>
+        </div>
+      </footer>
+</body>
+
+</html>

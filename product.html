@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html>
+    <head>
+     <link rel="stylesheet" href="css/styles.css">
+    </head>
+    <body>
+        <nav>
+            <div class="nav__header">   <!-- naming class for header-->
+              <div class="nav__logo">
+                <a href="#">
+                  <img src="image/logo-dark.png" alt="logo" class="logo-dark" /> <!--adding image-->
+                  <img src="image/logo-white.png" alt="logo" class="logo-white" />
+                </a>
+              </div>
+              <div class="nav__menu__btn" id="menu-btn">
+                <i class="ri-menu-line"></i>
+              </div>
+            </div>
+            <!--Making nav bar index as home , product , research , blog, aboutus-->
+            <ul class="nav__links" id="nav-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="product.html">Product</a></li>
+              <li><a href="Research.html">Research</a></li>
+              <li><a href="Blog.html">Blog</a></li>
+              <li><a href="Aboutus.html">About Us</a></li>
+              <li><button class="btn" onclick="showAlert()">Buy Now</button></li>
+            </ul>
+          </nav>
+
+              <!-- script for alert -->
+    <script>
+        function showAlert() {
+          alert("Choose the product, cost 1 million.");
+        }
+      </script>
+        <!--InternalCSS-->
+        <style> 
+            img{
+                object-fit: contain;
+                max-width: 100%;
+                max-height: 100%;
+            }
+            .items-image{
+                width: 300px;
+                height: 300px;
+            }
+
+            /* Popup style */
+            .popup {
+                position: fixed;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                background-color: #f5f905;
+                padding: 20px;
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+                border-radius: 8px;
+                font-size: 18px;
+                z-index: 1000;
+                text-align: center;
+            }
+
+            .hidden {
+                display: none;
+            }
+        </style>
+
+        <!--PODUCT PAGE-->
+          <section id="shop">
+          <!--inlinestyle-->  <h2 style="color: orangered; text-decoration: underline;">Timeless Precision: Explore Our Exclusive Watch Collection</h2>
+            <p> Browse our curated selection of stylish and reliable watches, designed to complement every moment.
+                Whether you're looking for elegance, functionality, or both, find the perfect timepiece to suit your style.
+            </p> 
+      
+           <div class="items-row">
+
+          <div class="items-col">
+          <div class="items-image">
+           <img src="image/Best Rolex to buy 24.jpg0001.jpg">
+            <div class="card">
+                <span class="add-to-cart-btn">Add To Cart</span> 
+            </div>
+        </div> <br> <br>
+        <div class="content">
+            <h4> Rolex GMT Master II</h4>
+            <span>$45,743</span>
+        </div>
+        </div>
+
+        
+            <div class="items-col">
+            <div class="items-image">
+                <img src="image/1652823.png.transform.vacprodcardhd.avif">
+                <div class="card">
+                    <span class="add-to-cart-btn">Add To Cart</span>
+                </div>
+            </div> <br> <br>
+            <div class="content">
+                <h4> Vacheron Constatin </h4>
+                <span>$27,400</span>
+            </div>
+            </div>
+
+            <div class="items-col">
+                <div class="items-image">
+                    <img src="image/133949-fv_1200x.webp">
+                    <div class="card">
+                        <span class="add-to-cart-btn">Add To Cart</span> 
+                    </div>
+                </div> <br> <br>
+                <div class="content">
+                    <h4> Chanel J-12 </h4>
+                    <span>$7,400</span>
+                </div>
+            </div>
+
+                        
+                            <div class="items-col">
+                            <div class="items-image">
+                                <img src="image/65dc65ab61fe0_patek_philippe_ref_1518_steel_1170x1170_8031c7fde5.jpg">
+                                <div class="card">
+                                    <span class="add-to-cart-btn">Add To Cart</span>
+                    
+                            </div>
+
+                            </div> <br> <br> 
+                            <div class="content">
+                                <h4> Patek Phillippe Stainless Steel Ref</h4>
+                                <span>$12m</span>
+
+                                </div>
+                                </div>
+
+                                
+                                    <div class="items-col">
+                                    <div class="items-image">
+                                        <img src="image/custom-ap-watches-audemars-piguet-royal-oak-offshore-mens-diamond-watch_1-1702484716.jpg">
+                                        <div class="card">
+                                            <span class="add-to-cart-btn">Add To Cart</span>
+                            
+                                    </div>
+                                    </div> <br> <br>
+                                    <div class="content">
+                                        <h4> Piguet Royal Oak</h4>
+                                        <span>$44,000</span>
+                                        </div>
+                                             </div> 
+
+                                             
+                                                <div class="items-col">
+                                                <div class="items-image">
+                                                    <img src="image/breguet-classique-complications-5359bb-6b-9v6-dd0d27784115.webp">
+                                                    <div class="card">
+                                                        <span class="add-to-cart-btn">Add To Cart</span>
+                                        
+                                                </div>
+                                            </div> <br> <br>
+                                                <div class="content">
+                                                    <h4> Breguet Classic </h4>
+                                                    <span>$7,400</span>
+                                                    </div>
+                                                    </div>
+                                                    
+                                                        <div class="items-col">
+                                                        <div class="items-image">
+                                                            <img src="image/ab0fed19-7672_sku_020-07212_0.jpg">
+                                                            <div class="card">
+                                                                <span class="add-to-cart-btn">Add To Cart</span>
+                                                
+                                                        </div>
+                                                    </div> <br> <br>
+                                                        <div class="content">
+                                                            <h4> Seiko Presage </h4>
+                                                            <span>$595,5</span>
+                                                            </div>
+                                                            </div>
+                                                
+                                                            
+                                                                <div class="items-col">
+                                                                <div class="items-image">
+                                                                    <img src="image/Omega-Constellation-Manhattan-O13123412103001-Front.jpg">
+                                                                    <div class="card">
+                                                                        <span class="add-to-cart-btn">Add To Cart</span>
+                                                        
+                                                                </div>
+                                                            </div> <br> <br>
+                                                                <div class="content">
+                                                                    <h4> Omega Co-Axial</h4>
+                                                                    <span>$6350</span>
+                                                                    </div>
+                                                                    </div>
+                                                    
+                                                                    
+                                                                        <div class="items-col">
+                                                                        <div class="items-image">
+                                                                            <img src="image/richard-mille-rm-21-02-tourbillon-aerodyne.webp">
+                                                                            <div class="card">
+                                                                                <span class="add-to-cart-btn">Add To Cart</span>
+                                                                
+                                                                        </div>
+                                                                    </div> <br> <br>
+                                                                        <div class="content">
+                                                                            <h4> Richard Mille RM21-02 </h4>
+                                                                            <span>$928,000</span>
+                                                                            </div>
+                                                                            </div>
+
+                                                                            <div class="items-col">
+                                                                                <div class="items-image">
+                                                                                    <img src="image/DBEX0953-EX42-RD720SQ-MB-EON-RG-CALF-DIAM-SET-1-SQ_0000_DBEX0953-EX42-RD720SQ-MB-EON-RG-CALF-DIAM-SET-1.png">
+                                                                                    <div class="card">
+                                                                                        <span class="add-to-cart-btn">Add To Cart</span>
+                                                                        
+                                                                                </div>
+                                                                            </div> <br> <br>
+                                                                                <div class="content">
+                                                                                    <h4> Roger Dubuis Excalibur </h4>
+                                                                                    <span>$66,500</span>
+                                                                                    </div>
+                                                                                    </div>
+                                                            
+                                                                                    <div class="items-col">
+                                                                                        <div class="items-image">
+                                                                                            <img src="image/Breitling_Navitimer_B01_Chronograph_41_Boutique_Edition_008.webp">
+                                                                                            <div class="card">
+                                                                                                <span class="add-to-cart-btn">Add To Cart</span>
+                                                                                
+                                                                                        </div>
+                                                                                    </div> <br> <br>
+                                                                                        <div class="content">
+                                                                                            <h4> Breitling Navitimer BO1</h4>
+                                                                                            <span>$7,325</span>
+                                                                                            </div>
+                                                                                            </div>
+                                                                 
+                                                                                            <div class="items-col">
+                                                                                                <div class="items-image">
+                                                                                                    <img src="image/4373-pe-1-65-01-25-15-62.jpg">
+                                                                                                    <div class="card">
+                                                                                                        <span class="add-to-cart-btn">Add To Cart</span>
+                                                                                        
+                                                                                                </div>
+                                                                                            </div> <br> <br>
+                                                                                                <div class="content">
+                                                                                                    <h4> Glashute CZK </h4>
+                                                                                                    <span>$18,160</span>
+                                                                                                    </div>
+                                                                                                    </div>  
+
+
+                                                                                                    <div class="items-col">
+                                                                                                        <div class="items-image">
+                                                                                                            <img src="image/tudor-black-bay-chrono-41mm-automatic-men-s-watch-m79360n-0007-18.jpg">
+                                                                                                            <div class="card">
+                                                                                                                <span class="add-to-cart-btn">Add To Cart</span>
+                                                                                                
+                                                                                                        </div>
+                                                                                                    </div> <br> <br>
+                                                                                                        <div class="content">
+                                                                                                            <h4> Tudor Black Bay </h4>
+                                                                                                            <span>$4,695</span>
+                                                                                                            </div>
+                                                                                                            </div>
+                                                                                                    
+
+                                                                                                            <div class="items-col">
+                                                                                                                <div class="items-image">
+                                                                                                                    <img src="image/rolex-oyster-perpetual-41-yellow-dial-oystersteel-men-s-watch-124300-0004-4.jpg">
+                                                                                                                    <div class="card">
+                                                                                                                        <span class="add-to-cart-btn">Add To Cart</span>
+                                                                                                        
+                                                                                                                </div>
+                                                                                                            </div> <br> <br>
+                                                                                                                <div class="content">
+                                                                                                                    <h4> Rolex Oyster </h4>
+                                                                                                                    <span>$24,500</span>
+                                                                                                                    </div>
+                                                                                                                    </div>
+
+
+                                                                                                                    <div class="items-col">
+                                                                                                                        <div class="items-image">
+                                                                                                                            <img src="image/furlan-marri-havana-disco-525095977-800x1473.webp">
+                                                                                                                            <div class="card">
+                                                                                                                                <span class="add-to-cart-btn">Add To Cart</span>
+                                                                                                                
+                                                                                                                        </div>
+                                                                                                                    </div> <br> <br>
+                                                                                                                        <div class="content">
+                                                                                                                            <h4> Furlan Marri</h4>
+                                                                                                                            <span>$2,780</span>
+                                                                                                                            </div>
+                                                                                                                            </div>
+                                                                                                                                       
+
+                                                                                                                            <div class="items-col">
+                                                                                                                                <div class="items-image">
+                                                                                                                                    <img src="image/louis-vuitton-escale-cabinet-of-wonders-ko-s-garden-w3wg11-800x1183.webp">
+                                                                                                                                    <div class="card">
+                                                                                                                                        <span class="add-to-cart-btn">Add To Cart</span>
+                                                                                                                        
+                                                                                                                                </div>
+                                                                                                                            </div> <br> <br>
+                                                                                                                                <div class="content">
+                                                                                                                                    <h4> LV Escape Cabinet</h4>
+                                                                                                                                    <span>$283,246</span>
+                                                                                                                                    </div>
+                                                                                                                                    </div>
+                                                                                                                                            
+
+                                                                                                                                    <div class="items-col">
+                                                                                                                                        <div class="items-image">
+                                                                                                                                            <img src="image/louis-erard-le-regulateur-louis-erard-x-olivier-mosset-85237nn62-800x1328.webp">
+                                                                                                                                            <div class="card">
+                                                                                                                                                <span class="add-to-cart-btn">Add To Cart</span>
+                                                                                                                                    
+                                                                                                                                        </div>
+                                                                                                                                    </div> <br> <br>
+                                                                                                                                        <div class="content">
+                                                                                                                                            <h4> Louis Erard </h4>
+                                                                                                                                            <span>$4,104</span>
+                                                                                                                                            </div>
+                                                                                                                                            </div>
+
+                                                                                                                                            <div class="items-col">
+                                                                                                                                                <div class="items-image">
+                                                                                                                                                    <img src="image/arnold-son-perpetual-moon-38-white-gold-night-tide-1glmwz04ac284a-800x1298.webp">
+                                                                                                                                                    <div class="card">
+                                                                                                                                                        <span class="add-to-cart-btn">Add To Cart</span>
+                                                                                                                                            
+                                                                                                                                                </div>
+                                                                                                                                            </div> <br> <br>
+                                                                                                                                                <div class="content">
+                                                                                                                                                    <h4> Arnold & Son</h4>
+                                                                                                                                                    <span>$76,820</span>
+                                                                                                                                                    </div>
+                                                                                                                                                </div>
+                                                                                                                                                <BR> <BR> <BR>
+                                                                                                                                                           
+
+</div>
+         
+
+
+    </section>
+
+<!--SMART WATCHES-->
+<BR> <BR> <br>
+
+  <section id="smart"> 
+ <!--inlinestyle-->   <h1 style="color:orangered; text-decoration: underline;" >TOP 3 MOST SOLD SMART WATCHES 2025</h1>
+    <P id="pag1">As we move into 2025,smartwaches continue to grow in popularity,offering a mix of
+        style,technology,and functionality.Whether you're looking for fitness tracking,smart notifiactions,or outdoor adventure capabilities,
+    these top 3 most sold smartwaches are leading the market this year.Lets take a look at the best of the best.<!--inlinestyle--> <h2 style="color: red; text-decoration: double;">Click the image for its Demo Video</h2></P>
+<div class="smart-row">
+<div class="smart-col">
+ <div class="smart-content">
+    <h2>Louis Vuitton Tambour Horizon Light Up</h2>
+    <p> The Louis Vuitton Tmabour Horizon Light Up is a stylish smartwatch that combines luxury
+        with advanced technology.It features a sleek,round design with customizable watch face and
+        a vibrant LED light-up display.The watch tracks fitness,shows notifications,and offers GPS.
+        It also connects to your smartphone for easy access to apss and alerts.
+    </p>
+
+    <span class="add-to-cart-btn">Add To Cart</span>
+ </div>  
+ <a href="https://www.youtube.com/watch?v=D5HEgwTb698" target="_blank">
+ <img src="image/71432721-24e5-3e1f-927f-4ba518532f03-1716987153.jpg">
+ </a>
+</div>    
+
+   <br> <br>
+
+<div class="smart-col">
+<div class="smart-content">
+    <h2>Garmin Marq Aviator </h2>
+    <p> The Garmin Marq Aviator is a premium smartwatch designed for aviation enthusiastis.It has a rugged,
+        high quality build and offers uselful features like GPS navigaton,flight planning tools,and altimeter readings.
+        The watch also tracks fitness,heart rate,and sleep.With its modern design and advanced functions,it's perfect for pilots and outdoor adventures.
+    </p>
+    <span class="add-to-cart-btn">Add To Cart</span>
+ </div>  
+ <a href="https://www.youtube.com/watch?v=Ru0iRRodHJA" target="_blank">
+ <img src="image/cf-lg-202f6cb2-08bc-401a-af69-d1f64f1dcab3.webp">
+ </a>
+</div>       
+
+<br> <br>
+
+    <div class="smart-col">
+     <div class="smart-content">
+        <h2>Apple Watch Ultra 2</h2>
+        <p>The Apple Watch Ultra 2 is a tough and advanced smartwatch designed for outdoor adventures.It has a large,bright screen thats easy to read,
+            even in bright sunlight.The watch tracks your fitness,heart rate,and sleep,and includes GPS for navigation.The Apple Watch Ultra 2 also lets you recieve notifications,make calls,and use apps directly from your wrist,
+        making it a great choice for active users. </p>
+    
+        <span class="add-to-cart-btn">Add To Cart</span>
+     </div>  
+     <a href="https://www.youtube.com/watch?v=eANc0j30EVM" target="_blank">
+     <img src="image/Apple_Watch_Ultra_2_49mm_Black_Titanium_Alpine_Loop_Dark_Green_PDP_Image_Position_1__GBEN_ab9c1dc4-ff6d-43fe-984e-bc3f465e4813.webp">
+     </a>
+
+ 
+    </div>   
+    
+    <div id="popupMessage" class="popup hidden">
+        Successfully added to cart!
+      </div>
+
+      <!-- Script for add to cart -->
+
+      <script>
+        // Select all buttons with class add-to-cart-btn
+        const addToCartBtns = document.querySelectorAll('.add-to-cart-btn');
+        const popupMessage = document.getElementById('popupMessage');
+
+        // Add click event listener to each button
+        addToCartBtns.forEach(button => {
+          button.addEventListener('click', () => {
+            // Show the popup message
+            popupMessage.classList.remove('hidden');
+
+            // Hide the popup after 1 second
+            setTimeout(() => {
+              popupMessage.classList.add('hidden');
+            }, 1000);
+          });
+        });
+      </script>
+    
+       
+
+</div>
+
+  </section>
+
+    <!-- footer page for my website-->
+    <footer class="footer">
+        <div class="footer__top">
+          <div class="footer__logo-container">
+            <img src="image/logo-white.png" alt="logo" class="footer__logo" />
+          </div>
+          <a href="Blog.html" class="footer__info">
+          <div class="footer__info">
+            <div class="footer__about">
+              <h4 >Discover Timeless Elegance</h4>
+              <p>Our collection features meticulously crafted timepieces designed to stand the test of time. Each watch is a masterpiece that tells a story of precision and innovation.</p>
+            </div>
+            <div class="footer__subscribe">
+              <h4>Stay Updated on New Releases</h4>
+              <form onsubmit="showThankYouMessage(event)" method="post">
+                <input type="email" placeholder="Enter your email" required />
+                <button type="submit" class="btn">Subscribe</button>
+              </form>
+            </div>
+          </div>
+        </div>
+        
+        <div class="footer__about-section">
+          <a href="aboutus.html"> 
+          <h4>About Us</h4>
+          <p>We are Lovley, a luxury watch brand that brings innovation, style, and precision together. With our curated collection of timeless timepieces, we make sure you experience the best of craftsmanship and modern design.</p>
+        </div>
+        <div class="footer__bottom">
+          <div class="footer__social">
+            <a href="#" class="footer__social-icon"><i class="fab fa-facebook"></i></a>
+            <a href="#" class="footer__social-icon"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="footer__social-icon"><i class="fab fa-instagram"></i></a>
+          </div>
+          <p>Copyright © 2024 Lovley. All rights reserved.</p>
+        </div>
+      </footer>
+  <script src="main.js"></script>
+
+    </body>
+</html>
